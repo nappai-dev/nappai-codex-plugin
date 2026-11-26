@@ -1,0 +1,25 @@
+{
+  "name": "nappai",
+  "version": "0.1.0",
+  "description": "Build NappAI flows from Codex: the NappAI assistant's skills and the scripts that connect the platform's MCP server.",
+  "author": {
+    "name": "Napptilus"
+  },
+  "homepage": "https://github.com/nappai-dev/nappai-codex-plugin",
+  "repository": "https://github.com/nappai-dev/nappai-codex-plugin",
+  "keywords": ["nappai", "flows", "automation", "mcp"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "NappAI",
+    "shortDescription": "Build and fix NappAI flows",
+    "longDescription": "Plan, build, run and fix NappAI flows from Codex through the platform's MCP server: the same skills the NappAI assistant uses, plus migrating from n8n, Make or Zapier, RAG agents, voice agents and the account settings.",
+    "developerName": "Napptilus",
+    "category": "Developer Tools",
+    "capabilities": ["Interactive", "Write"],
+    "defaultPrompt": [
+      "Connect Codex to my NappAI account",
+      "Build a NappAI flow that summarises my unread emails every morning"
+    ],
+    "brandColor": "#5B4BFF"
+  }
+}
