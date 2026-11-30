@@ -1,6 +1,6 @@
 {
   "name": "nappai",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Build NappAI flows from Codex: the NappAI assistant's skills and the scripts that connect the platform's MCP server.",
   "author": {
     "name": "Napptilus"
